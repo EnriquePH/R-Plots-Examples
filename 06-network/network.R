@@ -1,3 +1,4 @@
+# (c) R-PLOTS 2026
 #  ----------------------------------------------------------------------------
 #  R PLOTS EXAMPLES
 #  Simple interactive network graph.

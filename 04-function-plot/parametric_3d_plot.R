@@ -1,3 +1,4 @@
+# (c) R-PLOTS 2026
 #  ----------------------------------------------------------------------------
 #  R PLOTS EXAMPLES
 #  Parametric 3D curve with an interactive time slider (RStudio only).

@@ -1,5 +1,7 @@
 # R-Plots-Examples
 
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE.txt)
+
 Small, self-contained R plotting examples for learning R with the tidyverse
 (`dplyr`, `tidyr`, `ggplot2`) and a few interactive/3D packages.
 

@@ -1,3 +1,4 @@
+# (c) R-PLOTS 2026
 # R-Plots-Examples
 #
 #   make            Regenerate every PNG plot

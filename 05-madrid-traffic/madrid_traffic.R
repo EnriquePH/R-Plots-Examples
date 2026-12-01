@@ -1,3 +1,4 @@
+# (c) R-PLOTS 2026
 #  ----------------------------------------------------------------------------
 #  R PLOTS EXAMPLES
 #  Madrid Traffic data: reading a multi-sheet Excel file
