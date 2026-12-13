@@ -1,0 +1,12 @@
+# Changelog
+
+All notable changes to R-Plots-Examples are listed here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The examples have
+no version numbers.
+
+## [Unreleased]
+
+### Changed
+
+- The README shows the licence badge, and every script starts with a
+  copyright line.
