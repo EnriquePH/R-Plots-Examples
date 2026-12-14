@@ -54,4 +54,5 @@ p_gases <- ggplot(gases_long, aes(Date, Concentration, colour = Gas)) +
     labs(title = "Air Gases Concentration", x = NULL, colour = NULL) +
     theme_minimal()
 
-ggsave("air_gases.png", p_gases, width = 7, height = 4, dpi = 100, bg = "white")
+ggsave("air_gases.png", p_gases,
+       width = 7, height = 4, dpi = 100, bg = "white")

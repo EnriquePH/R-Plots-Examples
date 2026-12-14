@@ -8,5 +8,8 @@ no version numbers.
 
 ### Changed
 
+- All files within 79 columns: R scripts, `Makefile` (the R code of
+  `lint`, `style` and `install` in variables) and `.lintr`
+  (`line_length_linter(79L)`). Same plots and commands.
 - The README shows the licence badge, and every script starts with a
   copyright line.

@@ -30,7 +30,9 @@ scrape_manufacturers <- function(url) {
     #   A data frame with columns Name, Country and Remark.
     tables <- rvest::html_table(rvest::read_html(url))
     is_target <- vapply(tables,
-                        function(t) all(c("Name", "Country", "Remark") %in% names(t)),
+                        function(t) {
+                            all(c("Name", "Country", "Remark") %in% names(t))
+                        },
                         logical(1))
     if (!any(is_target)) stop("Manufacturers table not found at ", url)
     tables[[which(is_target)[1]]][, c("Name", "Country", "Remark")]
@@ -52,7 +54,8 @@ manufacturers <- read.csv(data_file,
 # Tidy the data ---------------------------------------------------------------
 
 # Split "Acquired (2010)" into Status = "Acquired" and Year = 2010.
-# An empty remark means the manufacturer is still active; "(#NA)" means no year.
+# An empty remark means the manufacturer is still active; "(#NA)" means
+# no year.
 manufacturers <- manufacturers |>
     extract(Remark,
             into = c("Status", "Year"),
@@ -70,7 +73,8 @@ by_country <- manufacturers |>
 p_country <- ggplot(by_country, aes(Freq, Country)) +
     geom_col(fill = "steelblue", width = .9) +
     scale_x_continuous(expand = expansion(mult = c(0, .05))) +
-    labs(title = "Number of Turbine Manufacturers by Country", x = NULL, y = NULL) +
+    labs(title = "Number of Turbine Manufacturers by Country",
+         x = NULL, y = NULL) +
     theme_minimal()
 
 ggsave("turbine_manufacturers_by_country.png", p_country,

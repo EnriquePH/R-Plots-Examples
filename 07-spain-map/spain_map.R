@@ -25,7 +25,8 @@ population <- mapSpain::pobmun25 |>
 # Areas are measured on the real geometry: with moveCAN = TRUE the Canary
 # Islands are shifted next to the peninsula, which would distort their area.
 # The detailed 1:1M boundaries are used here; the 1:20M ones used for drawing
-# shrink small provinces such as Ceuta and Melilla to less than half their size.
+# shrink small provinces such as Ceuta and Melilla to less than half their
+# size.
 areas <- esp_get_prov(moveCAN = FALSE, resolution = "01") |>
     mutate(area_km2 = as.numeric(st_area(geometry)) / 1e6) |>
     st_drop_geometry() |>
@@ -42,8 +43,10 @@ p_spain <- ggplot(provinces) +
     scale_fill_viridis_c(trans = "log10", labels = scales::label_comma(),
                          name = "Inhabitants\nper km²") +
     labs(title = "Population density by province, Spain 2025",
-         caption = "Data: INE municipal register 2025 · Boundaries: © EuroGeographics (GISCO)") +
+         caption = paste("Data: INE municipal register 2025 ·",
+                         "Boundaries: © EuroGeographics (GISCO)")) +
     theme_void() +
     theme(plot.margin = margin(10, 10, 10, 10))
 
-ggsave("spain_map.png", p_spain, width = 8, height = 6, dpi = 100, bg = "white")
+ggsave("spain_map.png", p_spain,
+       width = 8, height = 6, dpi = 100, bg = "white")

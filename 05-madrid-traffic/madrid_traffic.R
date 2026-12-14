@@ -56,7 +56,8 @@ accidents <- excel_sheets(xls_file) |>
 # Plot: accidents by weekday for each accident type ---------------------------
 
 p_accidents <- ggplot(accidents,
-                      aes(Weekday, Accidents, colour = factor(Year), group = Year)) +
+                      aes(Weekday, Accidents,
+                          colour = factor(Year), group = Year)) +
     geom_line() +
     facet_wrap(~ Type, scales = "free_y", ncol = 2) +
     scale_x_discrete(labels = substr(weekdays_es, 1, 2)) +
@@ -65,4 +66,5 @@ p_accidents <- ggplot(accidents,
          x = NULL, y = "Accidents", colour = "Year") +
     theme_minimal()
 
-ggsave("madrid_traffic.png", p_accidents, width = 8, height = 9, dpi = 100, bg = "white")
+ggsave("madrid_traffic.png", p_accidents,
+       width = 8, height = 9, dpi = 100, bg = "white")
