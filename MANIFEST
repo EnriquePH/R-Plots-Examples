@@ -9,6 +9,8 @@ Repository
   LICENSE.txt                   GPL-3.0 license
   .gitignore                    Ignored R session files (.Rhistory, .RData) and editor files
   .gitattributes                Line-ending (LF) and binary file rules
+  REUSE.toml                    REUSE 3.3: licence of files without headers
+  LICENSES/                     Licence texts (GPL-3.0, third-party data)
 
 01-wind-energy/                 Wind-turbine manufacturers (bar, pie and scatter plots)
   turbines_manufacturers.R      Script: loads/scrapes data, tidies it, saves 3 plots

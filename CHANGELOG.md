@@ -6,6 +6,13 @@ no version numbers.
 
 ## [Unreleased]
 
+### Added
+
+- REUSE 3.3: SPDX headers (GPL-3.0-or-later, Enrique Pérez Herrero) in
+  place of `(c) R-PLOTS`, `LICENSES/` and `REUSE.toml`; the bundled data are
+  declared as third-party (The Wind Power, Ayuntamiento de Madrid);
+  `make lint` runs `reuse lint`.
+
 ### Changed
 
 - All files within 79 columns: R scripts, `Makefile` (the R code of

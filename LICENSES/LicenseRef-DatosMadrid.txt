@@ -1,0 +1,12 @@
+Third-party data, not covered by this repository's licence.
+
+File: 05-madrid-traffic/03_accidentes_por_tipo_y_dia_semana_2013.xls
+Source: Ayuntamiento de Madrid, Portal de datos abiertos,
+        "Accidentes de tráfico" (2013)
+        http://datos.madrid.es/egob/catalogo/207831-2-accidentes-trafico.xls
+Copyright (c) Ayuntamiento de Madrid.
+
+Reused under the conditions of use of the Madrid open data portal
+(https://datos.madrid.es, "Aviso legal" / conditions of use), which allow
+reuse provided the source is cited: "Origen de los datos: Ayuntamiento de
+Madrid".

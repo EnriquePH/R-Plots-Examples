@@ -1,0 +1,9 @@
+Third-party data, not covered by this repository's licence.
+
+File: 01-wind-energy/turbines_manufacturers_en.csv
+Source: The Wind Power, "Wind turbine manufacturers"
+        https://www.thewindpower.net/turbines_manufacturers_en.php
+Copyright (c) The Wind Power. All rights reserved by its owner.
+
+A snapshot of the public table, kept only so that the example runs offline.
+Any other use of the data is subject to the terms of thewindpower.net.

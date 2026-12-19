@@ -1,0 +1,21 @@
+version = 1
+
+[[annotations]]
+path = [
+  ".gitattributes", ".gitignore", ".lintr", "MANIFEST", "**.md", "**.png",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2015 Enrique Pérez Herrero"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "01-wind-energy/turbines_manufacturers_en.csv"
+precedence = "override"
+SPDX-FileCopyrightText = "The Wind Power"
+SPDX-License-Identifier = "LicenseRef-TheWindPower"
+
+[[annotations]]
+path = "05-madrid-traffic/03_accidentes_por_tipo_y_dia_semana_2013.xls"
+precedence = "override"
+SPDX-FileCopyrightText = "2013 Ayuntamiento de Madrid"
+SPDX-License-Identifier = "LicenseRef-DatosMadrid"

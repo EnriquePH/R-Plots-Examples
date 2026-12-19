@@ -1,4 +1,5 @@
-# (c) R-PLOTS 2026
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2015 Enrique Pérez Herrero
 #  ----------------------------------------------------------------------------
 #  R PLOTS EXAMPLES
 #  Madrid Traffic data: reading a multi-sheet Excel file

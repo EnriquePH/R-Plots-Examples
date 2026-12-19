@@ -85,4 +85,7 @@ interactively.
 
 ## License
 
-GPL-3.0 — see [LICENSE.txt](LICENSE.txt).
+GPL-3.0-or-later — see [LICENSE.txt](LICENSE.txt). The bundled data are not
+covered by it: the wind-turbine table is © The Wind Power and the Madrid
+accidents file is © Ayuntamiento de Madrid (open data, cite the source); see
+[`LICENSES/`](LICENSES) and [`REUSE.toml`](REUSE.toml).

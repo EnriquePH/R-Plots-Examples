@@ -1,4 +1,5 @@
-# (c) R-PLOTS 2026
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2015 Enrique Pérez Herrero
 #  ----------------------------------------------------------------------------
 #  R PLOTS EXAMPLES
 #  Parametric 3D curve with an interactive time slider (RStudio only).

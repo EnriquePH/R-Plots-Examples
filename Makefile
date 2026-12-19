@@ -1,9 +1,10 @@
-# (c) R-PLOTS 2026
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2015 Enrique Pérez Herrero
 # R-Plots-Examples
 #
 #   make            Regenerate every PNG plot
 #   make <folder>   Regenerate the plots of one example, e.g. make 02-air-gases
-#   make lint       Check R style with lintr (settings in .lintr)
+#   make lint       Check R style with lintr (.lintr) and REUSE compliance
 #   make style      Reformat R scripts with styler (4-space indent)
 #   make install    Install the R packages used by the examples
 #                   (system libraries for sf: see README)
@@ -71,6 +72,7 @@ $(SPAIN): 07-spain-map/spain_map.R
 
 lint:
 	$(RSCRIPT) -e '$(LINT_R)'
+	uvx reuse lint -q
 
 style:
 	$(RSCRIPT) -e '$(STYLE_R)'
